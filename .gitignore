@@ -1,0 +1,46 @@
+# Build directories
+build/
+cmake-build-*/
+
+# Data output files
+data/
+
+# Compiled binaries
+*.exe
+*.out
+*.app
+
+# Geant4 specific
+*.wrl
+*.heprep
+*.mac~
+
+# Temporary files
+*~
+*.tmp
+*.bak
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Log files
+*.log
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps
+
+# Geant4 runtime files
+G4WORKDIR/

@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/mttricks/liquid_accel_review/activation_simulations/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
